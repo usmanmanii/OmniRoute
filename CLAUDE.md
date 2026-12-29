@@ -562,3 +562,5 @@ When parsing streaming LLM responses (e.g. Responses API), check if a chunk repr
 ### 3. Database Handles in Tests
 
 Ensure that any unit tests that trigger database migrations or establish SQLite connections call `resetDbInstance()` and properly clean up/close all DB handles in a `test.after(...)` hook. Failure to release database connection handles will cause Node's native test runner to hang indefinitely.
+
+@./AGENTS.md
